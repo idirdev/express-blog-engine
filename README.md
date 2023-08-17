@@ -1,3 +1,5 @@
+> **Archived** — Kept for reference. Not part of the current portfolio. See [auth-audit-api](https://github.com/idirdev/auth-audit-api) instead.
+
 # Express Blog Engine
 
 ![Express](https://img.shields.io/badge/Express-4.18-000000?logo=express&logoColor=white)
