@@ -140,3 +140,22 @@ Change the password immediately after your first login.
 ## License
 
 MIT
+
+---
+
+## 🇫🇷 Documentation en français
+
+### Description
+**Express Blog Engine** est un moteur de blog complet construit avec Express.js et TypeScript. Il propose la gestion des articles, l'authentification des utilisateurs, les commentaires et une API REST. Ce projet illustre une architecture MVC classique avec Node.js.
+
+### Installation
+```bash
+npm install
+```
+
+### Utilisation
+```bash
+npm run dev    # Serveur de développement
+npm run build  # Compilation TypeScript
+npm start      # Démarrage en production
+```
